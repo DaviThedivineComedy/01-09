@@ -1,0 +1,36 @@
+.Card{
+    background: linear-gradient( to bottom right, #97CDF0, #59B7F6, #009AFF, #005B98);
+    border-radius: 20px;
+    border: 25px black;
+    width: 350px;
+    display: inline-flexbox;
+    margin-bottom: 20px;
+}
+
+.Card_img{
+    width: 200px;
+    margin-left: 75px;
+}
+
+.Card_title{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    color: #000000;
+}
+
+.Card_footer{
+    text-align: center;
+    width: 350px;
+    height: 100px;
+}
+
+.Card_price{
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+
+.Card.btn{
+    
+}
